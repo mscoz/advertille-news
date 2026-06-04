@@ -37,7 +37,7 @@ async function fetchWithTimeout(url) {
   return fetch(url, {
     redirect: "follow",
     signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
-    headers: { "user-agent": "scoz-news-link-audit/1.0" },
+    headers: { "user-agent": "advertille-news-link-audit/1.0" },
   });
 }
 
@@ -142,3 +142,4 @@ async function main() {
 }
 
 await main();
+process.exit(process.exitCode ?? 0);

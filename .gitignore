@@ -1,4 +1,6 @@
 .playwright-mcp/
+.playwright-cli/
+output/
 .claude/
 __pycache__/
 *.pyc
@@ -13,3 +15,9 @@ build_html.py
 noticias-cache.json
 data/
 .DS_Store
+
+!build_html.py
+!noticias-data.json
+!data/
+data/*
+!data/2026-06-01.json

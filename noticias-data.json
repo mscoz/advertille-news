@@ -1,0 +1,239 @@
+{
+  "weeks": [
+    {
+      "id": "2026-06-01",
+      "label": "1-7 jun/26",
+      "label_full": "1 a 7 de junho de 2026",
+      "items": {
+        "oab_compliance": [
+          {
+            "title": "Provimento 205/2021 confirma que marketing jurídico é permitido, mas com limites claros",
+            "source": "OAB Nacional",
+            "date": "Referência oficial",
+            "url": "https://www.oab.org.br/leisnormas/legislacao/provimentos/205-2021",
+            "summary": "O Provimento 205/2021 estabelece que o marketing jurídico é permitido quando compatível com sobriedade, caráter informativo e ausência de mercantilização ou captação indevida de clientela.",
+            "post_angle": "Post carrossel: 'Marketing jurídico não é proibido, mas não é varejo'. Explicar a diferença entre presença digital informativa e publicidade de oferta direta.",
+            "practical_implication": "Antes de impulsionar posts ou criar campanhas, o escritório precisa revisar se a mensagem informa e orienta ou se está vendendo promessa de resultado.",
+            "compliance_risk": "medio",
+            "applicability": "todos",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "Cartilha da OAB organiza dúvidas práticas sobre publicidade na advocacia",
+            "source": "Comitê Regulador do Marketing Jurídico",
+            "date": "2024",
+            "url": "https://marketingjuridico.oab.org.br/doc/cfoab--cartilha-digital-publicidade-advocacia.pdf",
+            "summary": "A cartilha detalha situações recorrentes de publicidade na advocacia, incluindo redes sociais, identificação profissional, conteúdo informativo, uso de imagem, comunicação e limites éticos.",
+            "post_angle": "Post educativo: 'O que a OAB permite no Instagram do advogado?'. Transformar dúvidas comuns em exemplos simples, sem prometer captação.",
+            "practical_implication": "A cartilha deve virar checklist interno antes de publicar anúncios, stories, caixinhas de pergunta ou páginas de captura.",
+            "compliance_risk": "baixo",
+            "applicability": "todos",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "OAB cria grupo de trabalho para atualizar normas de publicidade na advocacia",
+            "source": "OAB Nacional",
+            "date": "2025",
+            "url": "https://www.oab.org.br/noticia/63140/grupo-de-trabalho-da-oab-atualizara-normas-sobre-publicidade-na-advocacia",
+            "summary": "A OAB Nacional informou a criação de grupo de trabalho para revisar o Provimento 205/2021 diante das transformações digitais e novas práticas de comunicação.",
+            "post_angle": "Post de contexto: 'As regras de marketing jurídico podem evoluir'. Mostrar que o advogado não deve depender de táticas copiadas sem acompanhar a regulação.",
+            "practical_implication": "Estratégias de marketing precisam ser documentadas e revisáveis, porque o entendimento regulatório pode mudar com novas ferramentas digitais.",
+            "compliance_risk": "medio",
+            "applicability": "escritorio_maduro",
+            "source_tier": "oficial"
+          }
+        ],
+        "busca_local": [
+          {
+            "title": "Políticas do Perfil da Empresa no Google exigem informações verdadeiras e representação precisa",
+            "source": "Google Business Profile Help",
+            "date": "Referência oficial",
+            "url": "https://support.google.com/business/answer/2622994?hl=pt-BR",
+            "summary": "As políticas do Perfil da Empresa no Google exigem que empresas usem informações corretas e evitem conteúdo enganoso, inadequado ou que prejudique a experiência do usuário.",
+            "post_angle": "Post: 'Seu escritório aparece no Google de forma confiável?'. Explicar que presença local começa com dados consistentes, não com truques de ranking.",
+            "practical_implication": "Nome, categoria, endereço, telefone, horário e site precisam estar alinhados com a identidade real do escritório para reduzir risco de remoção ou baixa confiança.",
+            "compliance_risk": "baixo",
+            "applicability": "iniciante",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "Política de avaliações do Google reforça cuidado com reputação e prova social",
+            "source": "Google Business Profile Help",
+            "date": "Referência oficial",
+            "url": "https://support.google.com/business/answer/3474122?hl=pt-BR",
+            "summary": "O Google orienta empresas a lidar com avaliações dentro das regras da plataforma, sem manipulação, conteúdo inadequado ou práticas que distorçam a experiência real dos usuários.",
+            "post_angle": "Post: 'Avaliação no Google não é atalho ético'. Mostrar como reputação local deve ser construída sem compra, pressão ou incentivo indevido.",
+            "practical_implication": "Escritórios devem ter processo sóbrio para responder avaliações e corrigir dados, evitando condutas que possam parecer captação ou manipulação.",
+            "compliance_risk": "medio",
+            "applicability": "pequeno_escritorio",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "Google define responsabilidades para terceiros que gerenciam perfis de empresas",
+            "source": "Google Business Profile Help",
+            "date": "Referência oficial",
+            "url": "https://support.google.com/business/answer/7353941?hl=pt-BR",
+            "summary": "As políticas de terceiros do Google tratam da relação entre empresas e prestadores que administram perfis, incluindo transparência, consentimento e práticas aceitáveis.",
+            "post_angle": "Post: 'Quem gerencia seu perfil no Google precisa seguir regras'. Falar sobre transparência entre escritório, agência e plataforma.",
+            "practical_implication": "A gestão do Perfil da Empresa deve ter acesso controlado, clareza de responsabilidade e histórico de alterações para evitar perda de controle do ativo local.",
+            "compliance_risk": "baixo",
+            "applicability": "escritorio_maduro",
+            "source_tier": "oficial"
+          }
+        ],
+        "trafego_pago": [
+          {
+            "title": "Política de publicidade personalizada do Google restringe segmentação sensível",
+            "source": "Google Ads Policy",
+            "date": "Referência oficial",
+            "url": "https://support.google.com/adspolicy/answer/143465?hl=pt-BR",
+            "summary": "O Google Ads restringe publicidade personalizada baseada em categorias sensíveis e exige cuidado especial com interesses, dificuldades pessoais e dados usados para segmentação.",
+            "post_angle": "Post: 'Nem todo público pode ser usado em anúncio jurídico'. Explicar por que segmentação de dor, vulnerabilidade ou situação sensível exige cautela.",
+            "practical_implication": "Campanhas jurídicas devem priorizar intenção de busca, localização e conteúdo informativo, evitando segmentações que explorem condição pessoal do usuário.",
+            "compliance_risk": "alto",
+            "applicability": "todos",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "Central de políticas do Google Ads reforça que anunciantes respondem pelo cumprimento das regras",
+            "source": "Google Ads Policy",
+            "date": "Referência oficial",
+            "url": "https://support.google.com/google-ads/answer/6008942?hl=pt-BR",
+            "summary": "A central de políticas do Google Ads reúne regras de conteúdo, práticas proibidas, segurança do usuário e conformidade exigida de anunciantes.",
+            "post_angle": "Post: 'Anúncio aprovado não significa anúncio eticamente seguro'. Diferenciar política de plataforma de regra profissional da advocacia.",
+            "practical_implication": "Mesmo quando uma campanha passa na revisão do Google, o escritório ainda precisa validar OAB, LGPD e adequação da promessa comunicada.",
+            "compliance_risk": "medio",
+            "applicability": "todos",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "Padrões de anúncios da Meta exigem cuidado com atributos pessoais e linguagem sensível",
+            "source": "Meta Transparency Center",
+            "date": "Referência oficial",
+            "url": "https://transparency.meta.com/policies/ad-standards/",
+            "summary": "A Meta reúne seus padrões de anúncios no Transparency Center e define regras para conteúdo permitido, restrito e proibido nas plataformas do grupo.",
+            "post_angle": "Post: 'Cuidado com copies que apontam o dedo para a dor do cliente'. Mostrar exemplos seguros e inseguros sem transformar isso em consultoria jurídica.",
+            "practical_implication": "Anúncios para advocacia devem falar do tema de forma informativa, sem presumir que a pessoa está passando por divórcio, dívida, crime, doença ou conflito específico.",
+            "compliance_risk": "alto",
+            "applicability": "todos",
+            "source_tier": "oficial"
+          }
+        ],
+        "conteudo_autoridade": [
+          {
+            "title": "OAB reforça que conteúdo jurídico deve informar, não vender serviço como varejo",
+            "source": "OAB Nacional",
+            "date": "2023",
+            "url": "https://www.oab.org.br/noticia/61196/marketing-juridico-como-fazer-publicidade-em-obediencia-ao-estatuto-da-oab",
+            "summary": "A OAB explica que a publicidade na advocacia é possível, mas deve preservar sobriedade profissional e evitar traços mercantilistas.",
+            "post_angle": "Post: 'Conteúdo jurídico bom não precisa parecer anúncio agressivo'. Comparar educação, autoridade e venda direta.",
+            "practical_implication": "A linha editorial deve partir das dúvidas reais do público e transformar temas jurídicos em orientação geral, sem induzir contratação imediata.",
+            "compliance_risk": "baixo",
+            "applicability": "iniciante",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "OAB destaca limites para caixinhas de perguntas e conteúdo em redes sociais",
+            "source": "OAB Nacional",
+            "date": "2024",
+            "url": "https://www.oab.org.br/noticia/62451/cartilha-oferece-esclarecimentos-e-diretrizes-eticas-sobre-publicidade-para-advogados",
+            "summary": "A OAB divulgou cartilha que trata de redes sociais, caixinhas de perguntas e limites para não oferecer consultoria jurídica gratuita como forma de captar clientes.",
+            "post_angle": "Post: 'Caixinha de pergunta pode, consultoria gratuita como isca não'. Dar exemplos de perguntas informativas adequadas.",
+            "practical_implication": "Stories e lives precisam ter roteiro preventivo, com respostas gerais e convite para atendimento pelos canais formais quando houver caso concreto.",
+            "compliance_risk": "medio",
+            "applicability": "pequeno_escritorio",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "Migalhas discute a vedação ao fishing em conteúdo jurídico",
+            "source": "Migalhas",
+            "date": "2022",
+            "url": "https://www.migalhas.com.br/coluna/migalhas-do-processo-disciplinar-no-sistema-oab/377518/a-proibicao-do-fishing-no-marketing-de-conteudos-juridicos",
+            "summary": "O artigo analisa a diferença entre marketing de conteúdo jurídico informativo e práticas de angariamento ou captação indevida de clientes.",
+            "post_angle": "Post: 'Conteúdo que educa não é o mesmo que conteúdo que pesca cliente'. Usar a diferença como guia editorial.",
+            "practical_implication": "A pauta deve evitar títulos alarmistas, linguagem de urgência artificial e promessas de solução personalizada em conteúdo aberto.",
+            "compliance_risk": "medio",
+            "applicability": "todos",
+            "source_tier": "mercado"
+          }
+        ],
+        "dados_lgpd": [
+          {
+            "title": "ANPD orienta boas práticas para cookies e proteção de dados pessoais",
+            "source": "ANPD",
+            "date": "2022, atualizado em 2024",
+            "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias-periodo-eleitoral/anpd-lanca-guia-orientativo-201ccookies-e-protecao-de-dados-pessoais201d",
+            "summary": "A ANPD explica que cookies podem coletar dados pessoais e recomenda transparência, finalidade, controle do titular e adequação à LGPD.",
+            "post_angle": "Post: 'Seu site jurídico usa cookies de publicidade? Então precisa explicar isso'. Traduzir o tema sem juridiquês.",
+            "practical_implication": "Landing pages e sites de escritórios devem revisar banners, política de privacidade, pixels e finalidades de coleta antes de ampliar mídia paga.",
+            "compliance_risk": "medio",
+            "applicability": "todos",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "Guia da ANPD detalha banners, categorias de cookies e consentimento",
+            "source": "ANPD",
+            "date": "2025",
+            "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-cookies-e-protecao-de-dados-pessoais.pdf/view",
+            "summary": "O guia orientativo da ANPD apresenta exemplos de banners, categorias de cookies e práticas para informar titulares sobre coleta e tratamento de dados.",
+            "post_angle": "Post checklist: '3 perguntas antes de instalar pixel no site do escritório'. Focar em finalidade, transparência e controle.",
+            "practical_implication": "A operação de tráfego precisa documentar quais tags existem no site, por que coletam dados e como o usuário pode exercer direitos.",
+            "compliance_risk": "medio",
+            "applicability": "escritorio_maduro",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "ANPD resume conceitos básicos da LGPD em material de perguntas frequentes",
+            "source": "ANPD",
+            "date": "Referência oficial",
+            "url": "https://www.gov.br/anpd/pt-br/perguntas-frequentes.pdf",
+            "summary": "O material de perguntas frequentes da ANPD resume conceitos da LGPD, incluindo tratamento de dados pessoais, direitos dos titulares e responsabilidades dos agentes.",
+            "post_angle": "Post: 'Lead jurídico também é dado pessoal'. Mostrar que formulário, WhatsApp, CRM e remarketing fazem parte da mesma responsabilidade.",
+            "practical_implication": "Captura de leads precisa ter base, finalidade, segurança e retenção definida, especialmente quando o tema jurídico revela situação sensível.",
+            "compliance_risk": "alto",
+            "applicability": "todos",
+            "source_tier": "oficial"
+          }
+        ],
+        "ia_automacao": [
+          {
+            "title": "Comitê Regulador centraliza interpretação sobre marketing jurídico e novas práticas digitais",
+            "source": "Comitê Regulador do Marketing Jurídico",
+            "date": "Referência oficial",
+            "url": "https://marketingjuridico.oab.org.br/",
+            "summary": "O Comitê Regulador do Marketing Jurídico atua como órgão consultivo para propor interpretações e atualizações sobre publicidade e informação na advocacia.",
+            "post_angle": "Post: 'Antes de copiar uma automação, consulte a regra'. Mostrar que inovação em marketing jurídico precisa acompanhar interpretação institucional.",
+            "practical_implication": "Ferramentas de IA, fluxos automáticos e chatbots devem ser avaliados pelo risco de captação indevida, consultoria gratuita e comunicação enganosa.",
+            "compliance_risk": "medio",
+            "applicability": "todos",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "Debate da OAB já relacionava marketing jurídico, internet e inteligência artificial",
+            "source": "OAB Nacional",
+            "date": "2021",
+            "url": "https://www.oab.org.br/noticia/58811/marketing-juridico-e-novo-provimento-sobre-publicidade-na-advocacia-sao-debatidos-em-webinar",
+            "summary": "A OAB registrou debate sobre marketing jurídico e novo provimento, em contexto de atualização das práticas digitais e novas formas de relacionamento com clientes.",
+            "post_angle": "Post: 'IA não elimina a regra ética'. Usar o tema para explicar que tecnologia muda a execução, não a responsabilidade profissional.",
+            "practical_implication": "Automação deve apoiar triagem e comunicação inicial, mas não substituir análise humana nem prometer resposta jurídica personalizada em massa.",
+            "compliance_risk": "medio",
+            "applicability": "pequeno_escritorio",
+            "source_tier": "oficial"
+          },
+          {
+            "title": "OAB registra produção bibliográfica sobre marketing jurídico e inteligência artificial",
+            "source": "OAB Nacional",
+            "date": "2023",
+            "url": "https://www.oab.org.br/noticia/61316/oab-sedia-lancamento-de-livros-sobre-estatuto-da-advocacia-e-marketing-juridico",
+            "summary": "A OAB sediou lançamento de obras sobre Estatuto da Advocacia, Código de Ética e marketing jurídico, incluindo discussões ligadas à inovação na advocacia.",
+            "post_angle": "Post: 'Marketing jurídico exige repertório, não fórmula pronta'. Reforçar que tecnologia precisa ser combinada com ética e estratégia.",
+            "practical_implication": "A agência pode usar IA para pauta, análise e operação, mas deve manter revisão humana, rastreabilidade de fontes e separação entre informação e aconselhamento jurídico.",
+            "compliance_risk": "baixo",
+            "applicability": "escritorio_maduro",
+            "source_tier": "oficial"
+          }
+        ]
+      }
+    }
+  ]
+}
